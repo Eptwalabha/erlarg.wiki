@@ -1,0 +1,12 @@
+- [Home](Home)
+- [Install](install)
+- [syntax](syntax)
+  - [basic types](types)
+  - [custom types](custom-types)
+  - [named parameter](named-parameters)
+  - [options](options)
+- [Aliases](aliases)
+- [operators](syntax-operators):
+  - [sequence](syntax-operator-sequence)
+  - [any](syntax-operator-any)
+  - [first](syntax-operator-first)
